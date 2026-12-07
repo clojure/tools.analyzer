@@ -1,7 +1,7 @@
 Changelog
 ========================================
 
-* next
+* Release 1.2.3 on 7 Dec 2026
   * Fix regex? warning for Clojure 1.13
   * Update build infra
 * Release 1.2.2 on 15 Feb 2026
