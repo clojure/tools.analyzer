@@ -1,6 +1,9 @@
 Changelog
 ========================================
 
+* next
+  * Fix regex? warning for Clojure 1.13
+  * Update build infra
 * Release 1.2.2 on 15 Feb 2026
   * Fix for field-access syntax with arguments
 * Release 1.2.1 on 30 Dec 2025
